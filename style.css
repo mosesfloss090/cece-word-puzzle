@@ -1,0 +1,118 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, pink, lightblue);
+min-height: 100vh;
+overflow-x: hidden;
+}
+
+.container {
+text-align: center;
+padding: 20px;
+}
+
+h1 {
+color: white;
+text-shadow: 0 0 15px hotpink;
+font-size: 42px;
+}
+
+.top-bar {
+margin-bottom: 20px;
+}
+
+.mode-buttons button {
+padding: 12px 20px;
+margin: 5px;
+border: none;
+border-radius: 15px;
+font-size: 18px;
+cursor: pointer;
+background: white;
+color: hotpink;
+font-weight: bold;
+box-shadow: 0 0 15px white;
+transition: 0.3s;
+}
+
+.mode-buttons button:hover {
+transform: scale(1.05);
+}
+
+.info {
+margin-top: 15px;
+}
+
+#currentWord {
+color: deeppink;
+font-size: 34px;
+text-shadow: 0 0 10px white;
+}
+
+.grid {
+display: grid;
+justify-content: center;
+gap: 5px;
+margin-top: 20px;
+}
+
+.cell {
+width: 45px;
+height: 45px;
+background: rgba(255,255,255,0.9);
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 26px;
+font-weight: bold;
+cursor: pointer;
+user-select: none;
+transition: 0.2s;
+}
+
+.cell:hover {
+transform: scale(1.08);
+}
+
+.selected {
+background: hotpink;
+color: white;
+}
+
+.correct {
+background: deepskyblue;
+color: white;
+}
+
+.message {
+position: fixed;
+top: 40%;
+left: -100%;
+font-size: 60px;
+color: white;
+font-weight: bold;
+text-shadow: 0 0 25px hotpink;
+pointer-events: none;
+opacity: 0;
+}
+
+.animate {
+animation: slideAcross 3s linear;
+}
+
+@keyframes slideAcross {
+0% {
+left: -100%;
+opacity: 1;
+}
+
+50% {
+opacity: 1;
+}
+
+100% {
+left: 100%;
+opacity: 0;
+}
+}
